@@ -1,0 +1,6 @@
+C:\Users\Mia\Documents\PSoC Creator\Individual25\Design01.cydsn\Design01.cyprj|b6c8d07b-4e9d-4269-85c7-595ad258e78d
+C:\Program Files (x86)\Cypress\PSoC Creator\4.4\PSoC Creator\psoc\content\default\CyAnnotationLibrary\CyAnnotationLibrary.cylib\CyAnnotationLibrary.cyprj|f7851391-730b-4b00-a474-8c20c9deab35
+C:\Users\Mia\Documents\PSoC Creator\4.4\Downloads ( 4.4).cylib\Downloads ( 4.4).cyprj|ea71d261-62cb-44eb-b9d3-68ab9df71c17
+C:\Program Files (x86)\Cypress\PSoC Creator\4.4\PSoC Creator\psoc\content\cycomponentlibraryupdates\CyComponentLibraryUpdates.cylib\CyComponentLibraryUpdates.cyprj|f7e78522-7736-44e5-b8ab-1714206c9923
+C:\Program Files (x86)\Cypress\PSoC Creator\4.4\PSoC Creator\psoc\content\cycomponentlibrary\CyComponentLibrary.cylib\CyComponentLibrary.cyprj|df0a4c3e-327b-4f6f-b8b9-379dd2801007
+C:\Program Files (x86)\Cypress\PSoC Creator\4.4\PSoC Creator\psoc\content\cyprimitives\CyPrimitives.cylib\CyPrimitives.cyprj|925a14c4-ce4d-4268-bdeb-11fec84e98dc

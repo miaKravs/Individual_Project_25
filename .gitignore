@@ -1,0 +1,25 @@
+Build files
+Debug/
+Release/
+build/
+
+IDE temporary files
+*.log
+*.tmp
+*.bak
+*.user
+*.suo
+
+Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+Editor settings
+.vscode/
+.idea/
+
+Temporary files
+*.orig
+*.swp
+*.old
